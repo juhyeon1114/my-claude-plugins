@@ -1,6 +1,7 @@
 ---
 name: commit-squash
 description: "remote에 올리지 않은 로컬 커밋들을 하나로 squash한다. \"로컬 커밋들 하나로 합쳐\", \"squash해\" 요청 시 사용한다."
+model: sonnet
 ---
 
 - remote에 올리지 않은 커밋들을 하나로 합친다.

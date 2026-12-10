@@ -1,6 +1,7 @@
 ---
 name: commit-reword
 description: "로컬의 가장 최근 커밋 메시지를 작업 내용에 맞게 고친다. \"커밋 메세지 수정해\", \"메세지 amend해\" 요청 시 사용한다."
+model: sonnet
 ---
 
 - 가장 최근 커밋의 변경 내용을 보고 메시지를 `~/.claude/commit-message.md` 규칙에 맞게 다시 쓴다.

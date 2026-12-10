@@ -1,6 +1,7 @@
 ---
 name: push
 description: "현재 브랜치를 remote에 푸시한다. \"푸시해\", \"push해\" 요청 시 사용한다."
+model: sonnet
 ---
 
 - 현재 브랜치를 remote에 푸시한다.

@@ -1,6 +1,7 @@
 ---
 name: print-id
 description: "현재 세션의 Id를 복사하기 쉽게 출력한다. 세션 Id가 필요할 때 사용한다."
+model: sonnet
 disable-model-invocation: true
 ---
 
