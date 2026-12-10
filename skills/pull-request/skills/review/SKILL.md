@@ -64,3 +64,9 @@ disable-model-invocation: true
 - 코멘트 초안은 깃헙에 한 번에 붙여넣을 수 있는 형식으로 작성한다. 
 - 코멘트 초안을 작성할 때는 `suggestion` 블록을 적극 활용한다.
 - 코멘트 초안을 어떤 위치 또는 어떤 파일의 몇번째 라인에 쓰면 되는지도 명시한다.
+  - 파일 경로는 저장소 루트 기준 경로만 한 줄짜리 코드블록에 따로 쓴다. 링크로 만들지 않고, 라인 번호와 설명은 코드블록 밖에 쓴다.
+  - 예)
+    위치: 136행
+    ```text
+    src/test/java/com/example/order/OrderServiceSpec.kt
+    ```
