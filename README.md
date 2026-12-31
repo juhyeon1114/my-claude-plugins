@@ -29,10 +29,6 @@ claude plugin install git@juhyeon1114
 ```
 
 ```zsh
-claude plugin install session@juhyeon1114
-```
-
-```zsh
 claude plugin install skill@juhyeon1114
 ```
 
@@ -96,20 +92,11 @@ GitHub PR을 리뷰하거나 PR 글을 쓴다. 결과는 채팅으로만 보여�
 - 커밋 메시지는 `~/.claude/commit-message.md`가 있으면 그 규칙을 따르고, 없으면 Conventional Commits 형식으로 쓴다.
 - 커밋 스킬은 푸시하지 않고, 푸시 스킬은 커밋하지 않는다.
 
-## 6) session
-세션에서 한 일을 정리하거나 다음 세션으로 넘긴다.
-
-- `/session:decisions`: 결정 사항을 결론, 근거, 링크 표로 뽑는다. 대상을 지정하지 않으면 이 세션을 다룬다.
-- `/session:handoff`: 새 세션이 작업을 이어받을 수 있게 목표, 지금 상태, 남은 일, 주의할 점을 붙여 넣을 글로 정리한다.
-- `/session:retro`: 세션에서 Claude를 바로잡은 지점을 찾아 `CLAUDE.md`나 스킬에 넣을 규칙을 제안한다. 고른 규칙만 반영한다.
-- `/session:print-id`: 현재 세션의 Id를 복사하기 쉽게 출력한다.
-- `decisions`, `handoff`, `retro`는 "결정 사항 정리해", "핸드오프 써줘", "세션 회고해"라고 말해도 동작한다.
-
-## 7) skill
+## 6) skill
 - `/skill:improve <스킬 폴더>`: 스킬을 Anthropic 스킬 작성 모범 사례 체크리스트로 점검하고, 통과하지 못한 항목을 고친다. "스킬 개선해", "스킬 점검해"라고 말해도 동작한다.
 - 점검만 하라고 하면 고치지 않고 표로 보고한다.
 
-## 8) invest
+## 7) invest
 국내와 미국 시장, 종목을 분석한다. "오늘 시장 어때", "삼성전자 수급 봐줘", "미국 저평가 종목 찾아줘"처럼 말해도 동작한다.
 
 | 출처 | 쓰는 데이터 | 받는 방식 |
@@ -126,7 +113,7 @@ GitHub PR을 리뷰하거나 PR 글을 쓴다. 결과는 채팅으로만 보여�
 - KIS: KIS Developers에서 발급한 실전 App Key를 `~/.claude/.env`의 `KIS_APP_KEY`, `KIS_APP_SECRET`(또는 같은 이름의 환경 변수나 `~/.config/kis/credentials.json`)에 넣어야 한다.
 - 받은 데이터는 본인 투자 목적으로만 쓰고, 결과는 채팅과 로컬 파일에만 둔다.
 
-## 9) codebase
+## 8) codebase
 저장소에서 정리할 곳을 찾아 보고한다. 코드는 고치지 않는다.
 
 - `/codebase:garden [경로] [기준]`: 의존 방향, 표준 방식, 중복, 안 쓰는 코드 같은 10가지 기준으로 조사해, 효과가 큰 것부터 표와 고칠 코드의 diff로 보여준다. "가드닝할 것 찾아줘", "리팩터링할 것 조사해"라고 말해도 동작한다.
