@@ -76,11 +76,10 @@ claude plugin install invest@juhyeon1114
 GitHub PR을 리뷰하거나 PR 글을 쓴다. 결과는 채팅으로만 보여주고 GitHub에는 쓰지 않는다.
 
 - `/pull-request:review <PR 링크>`: PR을 리뷰하고 리뷰 요약과 코멘트 초안을 보여준다.
-- `/pull-request:review-with-agent <PR 링크>`: `review`에 `pr-review-toolkit` 에이전트 검증을 더한다.
 - `/pull-request:comment-review <코멘트 또는 PR 링크>`: 달린 코멘트가 타당한지 판단하고 답글 초안을 보여준다.
 - `/pull-request:write`: 작업 내용을 보고 PR 제목과 본문 초안을 보여준다.
 - `gh` CLI가 로그인되어 있어야 한다.
-- `review-with-agent`는 `pr-review-toolkit` 플러그인이 있어야 한다. `comment-review`는 있으면 함께 쓴다.
+- `comment-review`는 `pr-review-toolkit` 플러그인이 있으면 함께 쓴다.
 
 ## 5) git
 커밋과 푸시를 정해진 규칙대로 한다. "커밋해", "푸시해"처럼 말해도 동작한다.
