@@ -34,6 +34,7 @@ TOKEN_CACHE_FILE = Path.home() / ".cache" / "kis" / "token.json"
 
 # 만료 몇 초 전부터 캐시된 토큰을 새로 발급받을지
 TOKEN_REFRESH_MARGIN_SECONDS = 600
+REQUEST_TIMEOUT_SECONDS = 30
 MAX_RATE_LIMIT_RETRIES = 3
 PAGE_INTERVAL_SECONDS = 0.1
 
@@ -81,7 +82,7 @@ def load_credentials():
 def send(request):
     """요청을 보내고 (응답 헤더, 본문)을 돌려준다"""
     try:
-        with urllib.request.urlopen(request, timeout=30) as response:
+        with urllib.request.urlopen(request, timeout=REQUEST_TIMEOUT_SECONDS) as response:
             return response.headers, json.loads(response.read())
     except urllib.error.HTTPError as error:
         raw = error.read()
@@ -90,6 +91,8 @@ def send(request):
         except ValueError:
             body = {"raw": raw.decode(errors="replace")}
         raise ApiError(error.code, body)
+    except OSError as error:
+        fail(f"{BASE_URL} 에 연결하지 못했습니다. 네트워크 연결을 확인하세요. {error}")
 
 
 def issue_token(app_key, app_secret):

@@ -32,6 +32,7 @@ TOKEN_CACHE_FILE = Path.home() / ".cache" / "toss-invest" / "token.json"
 
 # 만료 몇 초 전부터 캐시된 토큰을 새로 발급받을지
 TOKEN_REFRESH_MARGIN_SECONDS = 60
+REQUEST_TIMEOUT_SECONDS = 30
 MAX_RATE_LIMIT_RETRIES = 3
 PAGE_INTERVAL_SECONDS = 0.25
 
@@ -115,7 +116,7 @@ def load_credentials():
 
 def read_response(request):
     try:
-        with urllib.request.urlopen(request, timeout=30) as response:
+        with urllib.request.urlopen(request, timeout=REQUEST_TIMEOUT_SECONDS) as response:
             return json.loads(response.read())
     except urllib.error.HTTPError as error:
         raw = error.read()
@@ -126,6 +127,8 @@ def read_response(request):
         api_error = ApiError(error.code, body)
         api_error.retry_after = error.headers.get("Retry-After")
         raise api_error
+    except OSError as error:
+        fail(f"{BASE_URL} 에 연결하지 못했습니다. 네트워크 연결을 확인하세요. {error}")
 
 
 def issue_token():
@@ -191,8 +194,8 @@ def get_with_token(path, params):
 
 
 def find_list_key(result):
-    """페이지 응답 result 에서 레코드 배열이 담긴 키"""
-    return next(key for key, value in result.items() if isinstance(value, list))
+    """페이지 응답 result 에서 레코드 배열이 담긴 키, 배열이 없으면 None"""
+    return next((key for key, value in result.items() if isinstance(value, list)), None)
 
 
 def fetch_pages(path, params, pages):
@@ -203,6 +206,9 @@ def fetch_pages(path, params, pages):
         return first
 
     list_key = find_list_key(result)
+    if list_key is None:
+        return first
+
     merged = list(result[list_key])
     for _ in range(pages - 1):
         cursor_field = next((field for field in PAGE_CURSORS if result.get(field)), None)
