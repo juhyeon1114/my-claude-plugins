@@ -42,6 +42,11 @@
       "name": "invest",
       "source": "./skills/invest",
       "description": "토스증권, 한국투자증권(KIS), Finviz로 국내와 미국 시장, 종목을 분석하는 스킬 (거래 기능 없음)"
+    },
+    {
+      "name": "codebase",
+      "source": "./skills/codebase",
+      "description": "저장소에서 가드닝할 곳을 기준에 따라 찾아 보고하는 스킬"
     }
   ]
 }

@@ -40,6 +40,10 @@ claude plugin install skill@juhyeon1114
 claude plugin install invest@juhyeon1114
 ```
 
+```zsh
+claude plugin install codebase@juhyeon1114
+```
+
 # 플러그인
 
 ## 1) open-in-anything-mac
@@ -121,3 +125,10 @@ GitHub PR을 리뷰하거나 PR 글을 쓴다. 결과는 채팅으로만 보여�
 - 토스증권: WTS의 `설정 > Open API`에서 발급한 키를 `~/.claude/.env`의 `TOSS_CLIENT_ID`, `TOSS_CLIENT_SECRET`(또는 같은 이름의 환경 변수나 `~/.config/toss-invest/credentials.json`)에 넣고, 호출할 PC의 IP를 허용 IP 목록에 등록해야 한다.
 - KIS: KIS Developers에서 발급한 실전 App Key를 `~/.claude/.env`의 `KIS_APP_KEY`, `KIS_APP_SECRET`(또는 같은 이름의 환경 변수나 `~/.config/kis/credentials.json`)에 넣어야 한다.
 - 받은 데이터는 본인 투자 목적으로만 쓰고, 결과는 채팅과 로컬 파일에만 둔다.
+
+## 9) codebase
+저장소에서 정리할 곳을 찾아 보고한다. 코드는 고치지 않는다.
+
+- `/codebase:garden [경로] [기준]`: 의존 방향, 표준 방식, 중복, 안 쓰는 코드 같은 10가지 기준으로 조사해, 효과가 큰 것부터 표로 보여준다. "가드닝할 것 찾아줘", "리팩터링할 것 조사해"라고 말해도 동작한다.
+- 경로나 기준을 주면 그것만 조사한다. 예) `/codebase:garden src/order 중복`
+- 저장소의 `CLAUDE.md`, 아키텍처 테스트, 린트 설정을 먼저 읽고 그 규칙으로 판정한다.
