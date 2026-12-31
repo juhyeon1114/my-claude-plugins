@@ -11,7 +11,7 @@ argument-hint: "<스킬 폴더>"
 
 ## 2단계: 점검
 
-[베스트 프랙티스](https://platform.claude.com/docs/ko/agents-and-tools/agent-skills/best-practices)를 읽고, 체크 리스트를 만들어서, 항목마다 통과 여부를 표시한다.
+[베스트 프랙티스](https://platform.claude.com/docs/ko/agents-and-tools/agent-skills/best-practices)를 읽고, 체크리스트를 만들어서, 항목마다 통과 여부를 표시한다.
 
 ## 3단계: 고치기
 
@@ -19,7 +19,7 @@ argument-hint: "<스킬 폴더>"
 
 1. 통과하지 못한 항목만 고친다. 스킬의 목적과 동작은 바꾸지 않는다.
 2. name 변경은 다른 곳의 참조를 깨뜨리므로 제안만 하고 사용자 확인 후 바꾼다.
-3. 고친 뒤 2단계를 다시 돌린다. 모든 항목이 통과할 때까지 반복한다.
+3. 고친 뒤 2단계를 다시 돌린다. 4단계에 이유와 함께 남길 항목을 빼고 모두 통과할 때까지 반복한다.
 
 ## 4단계: 보고
 
