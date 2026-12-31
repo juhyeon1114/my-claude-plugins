@@ -1,6 +1,6 @@
 ---
 name: write
-description: "PR의 작업 내용을 보고 제목과 본문 초안을 제안한다. Github에는 절대 직접 쓰지 않는다."
+description: "작업 내용을 보고 제목과 본문 초안을 제안한다."
 disable-model-invocation: true
 ---
 
@@ -34,7 +34,6 @@ disable-model-invocation: true
 - 변경 사항은 파일별로 나열하지 않고, 같은 목적의 변경을 한 줄로 묶는다.
 - PR에 이미 본문이 있으면 사람이 직접 넣은 이미지, 링크, 티켓 링크는 그대로 남긴다.
 - 장황하지 않고 중요한 내용만 간결하고 직관적으로 쓴다. `~/.claude/output-styles/korean-plain.md`가 있으면 그 어투를 따른다.
-- 다른 MCP는 쓰지 않는다.
 
 # 4. 본문에 쓰지 않는 것
 - PR 자체에 관한 메타 정보. 브랜치 이름, 대상 브랜치, 스택형 여부, 커밋 개수, diff 크기.
