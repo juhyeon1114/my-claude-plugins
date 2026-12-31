@@ -1,6 +1,6 @@
 ---
 name: comment-review
-description: "PR에 달린 코멘트를 검토하고 판단 결과와 답글 초안을 채팅으로만 보여준다."
+description: "GitHub PR에 달린 코멘트를 검토하고 판단 결과와 답글 초안을 채팅으로만 보여준다. 받은 코멘트가 타당한지, 내가 남긴 코멘트가 반영됐는지 확인할 때 사용한다."
 argument-hint: "<코멘트 또는 PR 링크>"
 disable-model-invocation: true
 ---

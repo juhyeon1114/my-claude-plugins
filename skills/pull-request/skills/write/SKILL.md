@@ -1,6 +1,6 @@
 ---
 name: write
-description: "작업 내용을 보고 제목과 본문 초안을 제안한다."
+description: "작업 내용을 보고 GitHub PR 제목과 본문 초안을 채팅으로만 보여준다. PR을 올리기 전이나 이미 올린 PR의 글을 고칠 때 사용한다."
 argument-hint: "[PR 링크]"
 disable-model-invocation: true
 ---
