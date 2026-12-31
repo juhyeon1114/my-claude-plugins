@@ -1,6 +1,7 @@
 ---
 name: review
 description: "PR을 리뷰하고 리뷰 요약과 코멘트 초안을 채팅으로만 보여준다."
+argument-hint: "<PR 링크>"
 disable-model-invocation: true
 ---
 

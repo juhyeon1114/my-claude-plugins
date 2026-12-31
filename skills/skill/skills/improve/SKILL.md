@@ -1,6 +1,7 @@
 ---
 name: improve
 description: "스킬(SKILL.md)을 Anthropic 스킬 작성 모범 사례 기준으로 점검하고 고친다. \"스킬 개선해\", \"스킬 점검해\", \"이 스킬 다듬어\" 요청 시 사용한다."
+argument-hint: "<스킬 폴더>"
 ---
 
 기준 문서: https://platform.claude.com/docs/ko/agents-and-tools/agent-skills/best-practices
